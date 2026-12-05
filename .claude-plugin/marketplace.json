@@ -1,0 +1,6 @@
+{
+  "name": "phosphor",
+  "description": "A deep green terminal look for Claude.",
+  "owner": { "name": "tajalaoui", "url": "https://github.com/tajalaoui" },
+  "plugins": [{ "name": "phosphor", "source": "./" }]
+}
