@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Voidrain palette: Void #020403, Panel #111a13, Accent #00c853, Neon #39ff88, Text #d8f7e1, Warning #ffd23f, Danger #ff5c7a, Cyan #3ee6ff">
+<rect x="0.5" y="0.5" width="1199" height="149" rx="14" fill="#080d0a" stroke="#0f3a1d"/>
+<g text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+<rect x="26" y="22" width="112" height="60" rx="8" fill="#020403" stroke="#2fbf6a" stroke-opacity="0.45"/><text x="82" y="108" font-size="16" fill="#d8f7e1">Void</text><text x="82" y="130" font-size="14" fill="#76b088">#020403</text>
+<rect x="174" y="22" width="112" height="60" rx="8" fill="#111a13" stroke="#2fbf6a" stroke-opacity="0.45"/><text x="230" y="108" font-size="16" fill="#d8f7e1">Panel</text><text x="230" y="130" font-size="14" fill="#76b088">#111a13</text>
+<rect x="322" y="22" width="112" height="60" rx="8" fill="#00c853" stroke="#2fbf6a" stroke-opacity="0.45"/><text x="378" y="108" font-size="16" fill="#d8f7e1">Accent</text><text x="378" y="130" font-size="14" fill="#76b088">#00c853</text>
+<rect x="470" y="22" width="112" height="60" rx="8" fill="#39ff88" stroke="#2fbf6a" stroke-opacity="0.45"/><text x="526" y="108" font-size="16" fill="#d8f7e1">Neon</text><text x="526" y="130" font-size="14" fill="#76b088">#39ff88</text>
+<rect x="618" y="22" width="112" height="60" rx="8" fill="#d8f7e1" stroke="#2fbf6a" stroke-opacity="0.45"/><text x="674" y="108" font-size="16" fill="#d8f7e1">Text</text><text x="674" y="130" font-size="14" fill="#76b088">#d8f7e1</text>
+<rect x="766" y="22" width="112" height="60" rx="8" fill="#ffd23f" stroke="#2fbf6a" stroke-opacity="0.45"/><text x="822" y="108" font-size="16" fill="#d8f7e1">Warning</text><text x="822" y="130" font-size="14" fill="#76b088">#ffd23f</text>
+<rect x="914" y="22" width="112" height="60" rx="8" fill="#ff5c7a" stroke="#2fbf6a" stroke-opacity="0.45"/><text x="970" y="108" font-size="16" fill="#d8f7e1">Danger</text><text x="970" y="130" font-size="14" fill="#76b088">#ff5c7a</text>
+<rect x="1062" y="22" width="112" height="60" rx="8" fill="#3ee6ff" stroke="#2fbf6a" stroke-opacity="0.45"/><text x="1118" y="108" font-size="16" fill="#d8f7e1">Cyan</text><text x="1118" y="130" font-size="14" fill="#76b088">#3ee6ff</text>
+</g>
+</svg>
