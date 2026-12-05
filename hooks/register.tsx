@@ -20,7 +20,7 @@ export const register: Register = on => {
         $.ui.log(String(error))
       }
     }
-    $.ui.status('root@phosphor:~$ ▌')
+    $.ui.status('root@voidrain:~$ ▌')
     $.ui.toast('> link established · access granted')
 
     return next(e)

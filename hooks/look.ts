@@ -7,8 +7,8 @@ export const TEXT = { primary: '#d8f7e1', secondary: '#a9d9b7', muted: '#76b088'
 export { SURFACES }
 
 const made = makeColors({
-  label: 'Phosphor',
-  id: 'phosphor',
+  label: 'Voidrain',
+  id: 'voidrain',
   only: 'dark',
   roles: { accent: '#00c853', danger: '#ff5c7a', success: '#39ff88', warning: '#ffd23f', pro: '#3ee6ff' },
   dark: {
